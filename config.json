@@ -1,0 +1,19 @@
+{
+    "components": [
+      
+      {
+        "name": "base-1",
+        "namespace": "rdk",
+        "type": "base",
+        "model": "john:tello:drone",
+        "attributes": {}
+      }
+    ],
+    "modules": [
+      {
+        "type": "local",
+        "name": "local-module-1",
+        "executable_path": "/Users/johnnicholson/viam-slam/tello-edu/run.sh"
+      }
+    ]
+  }
